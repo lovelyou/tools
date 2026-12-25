@@ -2,7 +2,7 @@
 
 # ================= 配置区域 =================
 CN_VPS_IP="116.62.136.134"                         # 你的国内 VPS IP 地址
-CHANGE_IP_API="http://ipapi.tcscloud.net:8002/changeip"           # 替换为你的实际换 IP API 网址
+CHANGE_IP_API="https://bytevirt.com/modules/addons/varioushook/doit.php?type=68Nib28UQ5sFVV3j&pass=AAC7vQAAFUnebP_xJcRBguq4SqH1gTZZ"           # 替换为你的实际换 IP API 网址
 LOG_FILE="/var/log/cn_network_check.log"
 # ===========================================
 
